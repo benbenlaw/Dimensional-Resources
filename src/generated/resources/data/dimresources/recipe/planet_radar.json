@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "dimresources:planet_locator",
+    "B": "dimresources:dimensional_stone_slab"
+  },
+  "pattern": [
+    " A ",
+    "BBB"
+  ],
+  "result": {
+    "id": "dimresources:planet_radar"
+  }
+}

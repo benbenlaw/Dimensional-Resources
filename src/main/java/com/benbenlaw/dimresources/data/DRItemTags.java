@@ -31,8 +31,8 @@ public class DRItemTags extends ItemTagsProvider {
 
         tag(Tags.Items.ORES).add(DRBlocks.DIMENSIONAL_ORE.get().asItem()).add(DRBlocks.DEEPSLATE_DIMENSIONAL_ORE.get().asItem());
 
-        tag(ItemTags.STAIRS).add(DRBlocks.DIMENSIONAL_STONE_BRICK_STAIRS.get().asItem(), DRBlocks.DIMENSIONAL_STONE_BRICK_WALL.get().asItem());
-        tag(ItemTags.SLABS).add(DRBlocks.DIMENSIONAL_STONE_SLAB.get().asItem(), DRBlocks.DIMENSIONAL_STONE_BRICK_WALL.get().asItem());
+        tag(ItemTags.STAIRS).add(DRBlocks.DIMENSIONAL_STONE_STAIRS.get().asItem(), DRBlocks.DIMENSIONAL_STONE_BRICK_STAIRS.get().asItem());
+        tag(ItemTags.SLABS).add(DRBlocks.DIMENSIONAL_STONE_SLAB.get().asItem(), DRBlocks.DIMENSIONAL_STONE_BRICK_SLAB.get().asItem());
         tag(ItemTags.WALLS).add(DRBlocks.DIMENSIONAL_STONE_WALL.get().asItem(), DRBlocks.DIMENSIONAL_STONE_BRICK_WALL.get().asItem());
 
     }

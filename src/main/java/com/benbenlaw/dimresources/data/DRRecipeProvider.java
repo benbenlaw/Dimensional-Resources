@@ -66,6 +66,15 @@ public class DRRecipeProvider extends RecipeProvider {
                 .unlockedBy("has_shard", has(DRItems.DIMENSIONAL_SHARD.get()))
                 .save(output);
 
+        //Planet Radar
+        shaped(RecipeCategory.MISC, DRBlocks.PLANET_RADAR)
+                .pattern(" A ")
+                .pattern("BBB")
+                .define('A', DRItems.PLANET_LOCATOR)
+                .define('B', DRBlocks.DIMENSIONAL_STONE_SLAB)
+                .unlockedBy("has_shard", has(DRItems.DIMENSIONAL_SHARD.get()))
+                .save(output);
+
         //Stone Stuff
         shaped(RecipeCategory.MISC, DRBlocks.DIMENSIONAL_STONE)
                 .pattern("AAA")

@@ -8,5 +8,5 @@
   "rotation_z": -25.0,
   "speed_x": 0.0,
   "speed_z": 0.01,
-  "excluded_dimensions": ["minecraft:the_end", "minecraft:overworld"]
+  "excluded_dimensions": ["minecraft:the_end", "minecraft:the_nether"]
 }

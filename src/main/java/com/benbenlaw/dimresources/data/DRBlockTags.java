@@ -36,6 +36,7 @@ public class DRBlockTags extends BlockTagsProvider {
                 .add(DRBlocks.DIMENSIONAL_ORE.get())
                 .add(DRBlocks.DEEPSLATE_DIMENSIONAL_ORE.get())
                 .add(DRBlocks.LASER.get())
+                .add(DRBlocks.PLANET_RADAR.get())
                 .add(DRBlocks.DIMENSIONAL_STONE.get())
                 .add(DRBlocks.DIMENSIONAL_STONE_STAIRS.get())
                 .add(DRBlocks.DIMENSIONAL_STONE_SLAB.get())
@@ -46,8 +47,8 @@ public class DRBlockTags extends BlockTagsProvider {
                 .add(DRBlocks.DIMENSIONAL_STONE_BRICK_WALL.get())
         ;
 
-        tag(BlockTags.STAIRS).add(DRBlocks.DIMENSIONAL_STONE_BRICK_STAIRS.get(), DRBlocks.DIMENSIONAL_STONE_BRICK_WALL.get());
-        tag(BlockTags.SLABS).add(DRBlocks.DIMENSIONAL_STONE_SLAB.get(), DRBlocks.DIMENSIONAL_STONE_BRICK_WALL.get());
+        tag(BlockTags.STAIRS).add(DRBlocks.DIMENSIONAL_STONE_STAIRS.get(), DRBlocks.DIMENSIONAL_STONE_BRICK_STAIRS.get());
+        tag(BlockTags.SLABS).add(DRBlocks.DIMENSIONAL_STONE_SLAB.get(), DRBlocks.DIMENSIONAL_STONE_BRICK_SLAB.get());
         tag(BlockTags.WALLS).add(DRBlocks.DIMENSIONAL_STONE_WALL.get(), DRBlocks.DIMENSIONAL_STONE_BRICK_WALL.get());
     }
 

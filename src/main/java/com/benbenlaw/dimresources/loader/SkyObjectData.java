@@ -12,6 +12,7 @@ import java.util.List;
 public record SkyObjectData(Identifier texture, int beamColor, float beamRadius, float size, float distance,
                             float rotationX, float rotationZ,
                             float speedX, float speedZ,
+                            float tilt,
                             List<Identifier> excludedDimensions) {
 
     public static final Codec<SkyObjectData> CODEC = RecordCodecBuilder.create(instance ->
@@ -25,6 +26,7 @@ public record SkyObjectData(Identifier texture, int beamColor, float beamRadius,
                     Codec.FLOAT.fieldOf("rotation_z").forGetter(SkyObjectData::rotationZ),
                     Codec.FLOAT.fieldOf("speed_x").forGetter(SkyObjectData::speedX),
                     Codec.FLOAT.fieldOf("speed_z").forGetter(SkyObjectData::speedZ),
+                    Codec.FLOAT.optionalFieldOf("tilt", 35.0f).forGetter(SkyObjectData::tilt),
                     Identifier.CODEC.listOf().optionalFieldOf("excluded_dimensions", List.of()).forGetter(SkyObjectData::excludedDimensions)
             ).apply(instance, SkyObjectData::new)
     );
@@ -39,6 +41,7 @@ public record SkyObjectData(Identifier texture, int beamColor, float beamRadius,
             ByteBufCodecs.FLOAT, SkyObjectData::rotationZ,
             ByteBufCodecs.FLOAT, SkyObjectData::speedX,
             ByteBufCodecs.FLOAT, SkyObjectData::speedZ,
+            ByteBufCodecs.FLOAT, SkyObjectData::tilt,
             Identifier.STREAM_CODEC.apply(ByteBufCodecs.list()), SkyObjectData::excludedDimensions,
             SkyObjectData::new
     );

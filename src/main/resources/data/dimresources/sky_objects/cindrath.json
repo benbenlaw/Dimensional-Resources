@@ -8,5 +8,6 @@
   "rotation_z": 86.0,
   "speed_x": 0.01,
   "speed_z": -0.02,
-  "excluded_dimensions": ["minecraft:overworld"]
+  "tilt": 20.0,
+  "excluded_dimensions": ["minecraft:the_end", "minecraft:the_nether"]
 }

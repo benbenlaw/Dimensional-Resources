@@ -41,6 +41,14 @@ public class DRModelProvider extends ModelProvider {
         itemModels.generateFlatItem(DRItems.PLANET_LOCATOR.get(), ModelTemplates.FLAT_ITEM);
         
         //Blocks
+        Block radar = DRBlocks.PLANET_RADAR.get();
+        TextureMapping radarTextures = new TextureMapping()
+                .put(TextureSlot.TOP, TextureMapping.getBlockTexture(radar, "_top"))
+                .put(TextureSlot.SIDE, new Material(DimResources.identifier("block/dimensional_stone")))
+                .put(TextureSlot.BOTTOM, new Material(DimResources.identifier("block/dimensional_stone")));
+        blockModels.blockStateOutput.accept(createSimpleBlock(radar,
+                plainVariant(ModelTemplates.SLAB_BOTTOM.create(radar, radarTextures, blockModels.modelOutput))));
+
         createMachineBlock(DRBlocks.LASER.get(), blockModels.blockStateOutput, blockModels.modelOutput);
         blockModels.createTrivialCube(DRBlocks.DEEPSLATE_DIMENSIONAL_ORE.get());
         blockModels.createTrivialCube(DRBlocks.DIMENSIONAL_ORE.get());

@@ -5,6 +5,7 @@ import com.benbenlaw.dimresources.DimResources;
 import com.benbenlaw.dimresources.block.DRBlockEntities;
 import com.benbenlaw.dimresources.block.DRBlocks;
 import com.benbenlaw.dimresources.block.entity.renderer.LaserBlockEntityRenderer;
+import com.benbenlaw.dimresources.block.entity.renderer.PlanetRadarRenderer;
 import com.benbenlaw.dimresources.item.DRDataComponent;
 import com.benbenlaw.dimresources.loader.SkyObjectData;
 import com.benbenlaw.dimresources.loader.SkyObjectLoader;
@@ -38,6 +39,7 @@ public class ClientEvents {
     @SubscribeEvent
     public static void registerRenderers(final EntityRenderersEvent.RegisterRenderers event) {
         event.registerBlockEntityRenderer(DRBlockEntities.LASER_BLOCK_ENTITY.get(), LaserBlockEntityRenderer::new);
+        event.registerBlockEntityRenderer(DRBlockEntities.PLANET_RADAR_BLOCK_ENTITY.get(), PlanetRadarRenderer::new);
     }
 
     @SubscribeEvent

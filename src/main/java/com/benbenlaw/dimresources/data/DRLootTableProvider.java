@@ -32,14 +32,15 @@ public class DRLootTableProvider extends VanillaBlockLoot {
         this.createDimensionalOreDrops(DRBlocks.DIMENSIONAL_ORE.get());
         this.createDimensionalOreDrops(DRBlocks.DEEPSLATE_DIMENSIONAL_ORE.get());
         this.dropSelf(DRBlocks.LASER.get());
+        this.dropSelf(DRBlocks.PLANET_RADAR.get());
 
         this.dropSelf(DRBlocks.DIMENSIONAL_STONE.get());
-        this.dropSelf(DRBlocks.DIMENSIONAL_STONE_WALL.get());
+        this.dropSelf(DRBlocks.DIMENSIONAL_STONE_STAIRS.get());
         this.add(DRBlocks.DIMENSIONAL_STONE_SLAB.get(), this::createSlabItemTable);
-        this.dropSelf(DRBlocks.DIMENSIONAL_STONE_BRICK_WALL.get());
+        this.dropSelf(DRBlocks.DIMENSIONAL_STONE_WALL.get());
 
         this.dropSelf(DRBlocks.DIMENSIONAL_STONE_BRICKS.get());
-        this.dropSelf(DRBlocks.DIMENSIONAL_STONE_BRICK_WALL.get());
+        this.dropSelf(DRBlocks.DIMENSIONAL_STONE_BRICK_STAIRS.get());
         this.add(DRBlocks.DIMENSIONAL_STONE_BRICK_SLAB.get(), this::createSlabItemTable);
         this.dropSelf(DRBlocks.DIMENSIONAL_STONE_BRICK_WALL.get());
 

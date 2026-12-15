@@ -20,6 +20,7 @@ public class DRLangProvider extends LanguageProvider {
         addBlockTranslation("dimensional_ore", "Dimensional Ore");
         addBlockTranslation("deepslate_dimensional_ore", "Deepslate Dimensional Ore");
         addBlockTranslation("laser", "Interdimensional Laser");
+        addBlockTranslation("planet_radar", "Planet Radar");
         addBlockTranslation("dimensional_stone", "Dimensional Stone");
         addBlockTranslation("dimensional_stone_stairs", "Dimensional Stone Stairs");
         addBlockTranslation("dimensional_stone_slab", "Dimensional Stone Slab");

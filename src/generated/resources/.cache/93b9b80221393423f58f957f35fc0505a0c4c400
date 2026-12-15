@@ -1,4 +1,4 @@
-// 26.1.2	2026-05-27T10:09:13.1662042	Model Definitions - dimresources
+// 26.1.2	2026-12-14T13:59:12.9746253	Model Definitions - dimresources
 5c49909c583e6c849ddbd1ca8034a2e749b4bcba assets/dimresources/blockstates/deepslate_dimensional_ore.json
 fef46b8f002d4c89bb4ca9ac6d664b50e6321a4d assets/dimresources/blockstates/dimensional_ore.json
 aa6698fb094a4b355c8bc7fccc82bd5312837e27 assets/dimresources/blockstates/dimensional_stone.json
@@ -10,6 +10,7 @@ b1a12e2196d724a7aa17eb8c8608a784ee53bc26 assets/dimresources/blockstates/dimensi
 142ae222c210a9c9cfaf75073e93135d0f06046c assets/dimresources/blockstates/dimensional_stone_stairs.json
 1c6c5fd7b1a6c1a33b6fa121120f9741528e16c9 assets/dimresources/blockstates/dimensional_stone_wall.json
 538e1851cc6f8977ebc978b18d9fc2c89151ea65 assets/dimresources/blockstates/laser.json
+fe293e506b003d5e190af57a0e74a9d67e68208c assets/dimresources/blockstates/planet_radar.json
 501229a08a16b39eefbc447f0ec3887cdc74970f assets/dimresources/items/deepslate_dimensional_ore.json
 744554004f788324ecd548a7ef8d76d9d7846edd assets/dimresources/items/dimensional_ore.json
 3f816f2985bcc3f4f5c0c8946e8bb9c2ae5823cc assets/dimresources/items/dimensional_shard.json
@@ -23,6 +24,7 @@ f9dd7578b11ee9f748837343065804712d39e49b assets/dimresources/items/dimensional_s
 5848a0f6abd2bd546bb0d440bea95e302b2b5936 assets/dimresources/items/dimensional_stone_wall.json
 3d5ed388609d2835b6ec56f87b3a5d2240061fe7 assets/dimresources/items/laser.json
 4a6daf1571329bfed7449a79761fba0821091f65 assets/dimresources/items/planet_locator.json
+74b3bf3d88289c5a95c9efa63fa090929651d0ba assets/dimresources/items/planet_radar.json
 d2a2e7e73e3f2d94512b8ffa542f6f0239e96beb assets/dimresources/models/block/deepslate_dimensional_ore.json
 aca7075ad9e204a53b4b87d014e3d6b5a5d91977 assets/dimresources/models/block/dimensional_ore.json
 bd8d3fad2425cbb1aac9c87cfb5499fe86627345 assets/dimresources/models/block/dimensional_stone.json
@@ -49,5 +51,6 @@ aedb2484bf60e8c9aa08618fcb16f15b19a19a4f assets/dimresources/models/block/dimens
 789f960b9b50d32da85a2b0857ad206fbeeb2585 assets/dimresources/models/block/laser_vertical.json
 e8b103c240b2a5b1c1808f3a6d17f5924906a0f0 assets/dimresources/models/block/laser_working.json
 827b40523b781c73b1f0420beac05223a3ca179a assets/dimresources/models/block/laser_working_vertical.json
+71d269809ce0bccc847c37726eda86e36d5ccf24 assets/dimresources/models/block/planet_radar.json
 2eaf788e4df040dd07489c87e4d0403b8516d2d9 assets/dimresources/models/item/dimensional_shard.json
 e159469019f91781052e05b7c5888c494d474978 assets/dimresources/models/item/planet_locator.json

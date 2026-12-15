@@ -10,6 +10,7 @@
   "block.dimresources.dimensional_stone_stairs": "Dimensional Stone Stairs",
   "block.dimresources.dimensional_stone_wall": "Dimensional Stone Wall",
   "block.dimresources.laser": "Interdimensional Laser",
+  "block.dimresources.planet_radar": "Planet Radar",
   "chat.dimresources.discovered_planet": "Discovered Planet: %s",
   "item.dimresources.dimensional_shard": "Dimensional Shard",
   "item.dimresources.planet_locator": "Planet Locator",

@@ -4,6 +4,7 @@ import com.benbenlaw.core.block.SyncableBlock;
 import com.benbenlaw.dimresources.DimResources;
 import com.benbenlaw.dimresources.block.custom.DimensionalOreBlock;
 import com.benbenlaw.dimresources.block.custom.LaserBlock;
+import com.benbenlaw.dimresources.block.custom.PlanetRadarBlock;
 import com.benbenlaw.dimresources.item.DRItems;
 import net.minecraft.data.BlockFamilies;
 import net.minecraft.world.item.BlockItem;
@@ -38,6 +39,13 @@ public class DRBlocks {
                     .strength(4.5f, 3.0F)
                     .requiresCorrectToolForDrops()
                     .lightLevel(state -> state.getValue(SyncableBlock.RUNNING) ? 15 : 0)
+                    .noOcclusion()));
+
+    public static final DeferredBlock<Block> PLANET_RADAR = registerBlock("planet_radar",
+            properties -> new PlanetRadarBlock(properties
+                    .strength(2.5f, 2.5F)
+                    .requiresCorrectToolForDrops()
+                    .lightLevel(state -> 7)
                     .noOcclusion()));
 
     public static final DeferredBlock<Block> DIMENSIONAL_STONE = registerBlock("dimensional_stone",

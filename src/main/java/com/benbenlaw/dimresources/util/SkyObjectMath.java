@@ -33,11 +33,16 @@ public class SkyObjectMath {
                     0.0f
             );
 
-            float angleX = (sky.rotationX() + (sky.speedX() * gameTime)) % 360.0f;
-            float radX = (float) Math.toRadians(angleX);
+            //A fixed circle around the viewer: rotation_x is the compass heading and tilt is how far it leans.
+            //Only a planet with no speed_z of its own is carried round by speed_x
+            float heading = sky.speedZ() == 0.0f
+                    ? (sky.rotationX() + (sky.speedX() * gameTime)) % 360.0f
+                    : sky.rotationX();
 
-            Matrix4f tiltMatrix = new Matrix4f().rotationY(radX);
-            pos.mulDirection(tiltMatrix);
+            Matrix4f orbitPlane = new Matrix4f()
+                    .rotationY((float) Math.toRadians(heading))
+                    .rotateX((float) Math.toRadians(sky.tilt()));
+            pos.mulDirection(orbitPlane);
 
             return new Vec3(pos.x, pos.y, pos.z).normalize();
         }
